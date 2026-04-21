@@ -1,0 +1,144 @@
+@charset "UTF-8";
+
+:root{
+    --roxo-principal: #8b00ff;
+    --roxo-texto: #4a0082;
+    --verde-whatsapp: #25d366;
+    --fundo-verde-claro: #e8f9ed;
+    --fundo-cinza-claro: #f5f5f5;
+    --fundo-imagem: #f2f2f2;
+}
+
+body{
+    background-color: #e9ecef;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, Arial, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Container principal */
+.mobile-app-container{
+    max-width: 414px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-shadow: 0, 0, 20px, rgba(0, 0, 0, 0.15);
+}
+
+/* Header roxo */
+.header-roxo {
+    background-color: var(--roxo-principal);
+    color: #ffffff;
+}
+
+/* Área da imagem */
+.area-imagem{
+    background-color: var(--fundo-imagem);
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.img-produto{
+    width: 100%;
+    height: auto;
+    max-width: 350px;
+    transition: transform 0.3s ease;
+}
+
+/* Cursor pointer em tudo que for clicável */
+.bi, .dot, .btn-acao, a{
+    cursor: pointer;
+}
+
+
+/* Pontos do Carrossel */
+.carrossel-dots{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+.dot{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #ced4da;
+}
+
+.dot.ativo{
+    background-color: #495057;
+}
+
+/* Avaliações */
+.estrelas{
+    color: #212529;
+    font-size: 0.9rem;
+}
+
+.link-avaliacoes{
+    color: #6c757d;
+    font-size: 0.85rem;
+    text-decoration: underline;
+}
+
+/* Botões de Ação */
+.btn-acao{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    flex-shrink: 0;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-acao:active{
+    opacity: 0.7;
+}
+
+.btn-whatsapp{
+    background-color: var(--fundo-verde-claro);
+    color: var(--verde-whatsapp);
+}
+
+.btn-whatsapp:hover{
+    transform: scale(1.15);
+    background-color: var(--verde-whatsapp);
+    color: white;
+    box-shadow: 0, 4px, 12px, rgba(37, 211, 102, 0.3);
+}
+
+.btn-favorito{
+    background-color: var(--fundo-cinza-claro);
+    color: var(--roxo-principal);
+}
+
+.btn-favorito:hover{
+    transform: scale(1.15);
+    color: #ff4757;
+    background-color: #ffeef0;
+}
+
+/* Tipografia de Preço */
+.preco-destaque{
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #000;
+}
+
+.link-roxo{
+    color: var(--roxo-texto);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Ajustes Mobile */
+@media (max-width: 576px){
+    .mobile-app-container{
+        max-width: 100%;
+    }
+}
